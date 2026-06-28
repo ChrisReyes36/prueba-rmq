@@ -1,0 +1,14 @@
+{
+  "name": "primer-proyecto",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "producer": "node ./src/publisher/producer.js",
+    "consumer": "node ./src/subscriber/consumer.js",
+    "demo": "node demo.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "amqplib": "^2.0.1"
+  }
+}
